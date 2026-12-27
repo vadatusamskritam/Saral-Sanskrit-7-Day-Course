@@ -50,7 +50,12 @@ table th,table td{border:1px solid #93c5fd;padding:8px;text-align:center}table t
 <div class="card"><h2>👨‍🏫 आचार्य परिचय</h2><p><b>सत्यम् मिश्रा</b> - GOLD MEDALIST, संस्कृत शिक्षक। उद्देश्य: संस्कृत को हर घर तक, सरल हिंदी में पहुँचाना।</p><p style="margin-top:8px">📍 ओराई, उत्तर प्रदेश • 🕉️ संस्कृत संवर्धन मिशन</p></div>
 <div class="card"><h2>⭐ आज का श्लोक</h2><p style="font-size:18px"><b>विद्या ददाति विनयम्</b></p><p>विद्या विनम्रता देती है।</p><button class="btn2" onclick="speak('विद्या ददाति विनयम्')">🔊 सुनो</button></div>
 </div>
-<div id="dict" class="hidden"><div class="card"><h2>📖 संस्कृत - हिंदी शब्दकोश</h2><input id="search" placeholder="🔍 खोजो - जैसे: आम, कमल, कंप्यूटर..." oninput="renderDict()"><select id="filter" onchange="renderDict()"><option value="all">सभी श्रेणी</option><option value="kitchen">🍳 रसोई के साधन</option><option value="fruit">🍎 फल</option><option value="flower">🌸 पुष्प</option><option value="modern">💻 आधुनिक यंत्र</option><option value="basic">📘 मूल शब्द</option></select><div id="dictList" class="grid" style="margin-top:10px"></div></div></div>
+<div id="dict" class="hidden"><div class="card"><h2>📖 संस्कृत - हिंदी शब्दकोश</h2><input id="search" placeholder="🔍 खोजो - जैसे: आम, कमल, कंप्यूटर..." oninput="renderDict()"><select id="filter" onchange="renderDict()"><option value="all">सभी श्रेणी</option><option value="kitchen">🍳 रसोई के साधन</option><option value="fruit">🍎 फल</option><option value="flower">🌸 पुष्प</option><option value="modern">💻 आधुनिक यंत्र</option><option value="basic">📘 मूल शब्द</option><option value="animal">🐘 पशु</option>
+<option value="bird">🐦 पक्षी</option>
+<option value="body">🧍 शरीर</option>
+<option value="relation">👨‍👩‍👦 रिश्ते</option>
+<option value="nature">🌳 प्रकृति</option>
+<option value="school">🏫 विद्यालय</option></select><div id="dictList" class="grid" style="margin-top:10px"></div></div></div>
 <div id="course" class="hidden"><div class="card"><h2>📚 7-दिवसीय कोर्स</h2><p>किसी भी दिन पर क्लिक करो - विस्तृत जानकारी + Q&A + अभ्यास + Self Test खुलेगा।</p><div id="days"></div></div></div>
 <div id="shabdroop" class="hidden">
 <div class="card"><h2>📘 शब्द रूप - Topic Wise</h2><p>शब्द रूप = 7 विभक्ति x 3 वचन = 21 रूप। पहले Topic चुनो, फिर शब्द चुनो, पूरी Table खुलेगी।</p>
@@ -149,5 +154,17 @@ function checkQuiz(){let s=0; quizQ.forEach((q,i)=>{let el=document.querySelecto
 function makeCert(){let n=document.getElementById('certName').value.trim(); if(!n){alert('नाम लिखो');return;} document.getElementById('certBox').classList.remove('hidden'); document.getElementById('cName').innerText=n; document.getElementById('cCity').innerText=document.getElementById('certCity').value||'भारत'; alert('प्रमाण पत्र बन गया! 🎓');}
 function makeReceipt(){let n=document.getElementById('donorName').value.trim(), a=document.getElementById('donorAmt').value; if(!n||!a){alert('नाम और राशि लिखो');return;} document.getElementById('receiptBox').classList.remove('hidden'); document.getElementById('rNo').innerText='SS-'+Date.now().toString().slice(-6); document.getElementById('rDate').innerText=new Date().toLocaleDateString('hi-IN'); document.getElementById('rName').innerText=n; document.getElementById('rAmt').innerText='₹'+a; document.getElementById('rMode').innerText=document.getElementById('donorMode').value;}
 function printReceipt(){let r=document.getElementById('receiptBox').innerHTML; let w=window.open(''); w.document.write('<html><body>'+r+'</body></html>'); w.document.close(); w.print();}
+dict.push(
+['गजः','हाथी','animal','पशु'],['अश्वः','घोड़ा','animal','पशु'],['गौः','गाय','animal','पशु'],['कुक्कुरः','कुत्ता','animal','पशु'],['मार्जारः','बिल्ली','animal','पशु'],['सिंहः','शेर','animal','पशु'],['व्याघ्रः','बाघ','animal','पशु'],['वानरः','बंदर','animal','पशु'],['मूषकः','चूहा','animal','पशु'],['सर्पः','साँप','animal','पशु'],
+['काकः','कौआ','bird','पक्षी'],['मयूरः','मोर','bird','पक्षी'],['शुकः','तोता','bird','पक्षी'],['हंसः','हंस','bird','पक्षी'],['कपोतः','कबूतर','bird','पक्षी'],['कोकिलः','कोयल','bird','पक्षी'],['गरुडः','गरुड़','bird','पक्षी'],['उलूकः','उल्लू','bird','पक्षी'],
+['शिरः','सिर','body','शरीर'],['नेत्रम्','आँख','body','शरीर'],['कर्णः','कान','body','शरीर'],['नासिका','नाक','body','शरीर'],['मुखम्','मुँह','body','शरीर'],['हस्तः','हाथ','body','शरीर'],['पादः','पैर','body','शरीर'],['दन्तः','दाँत','body','शरीर'],['केशः','बाल','body','शरीर'],['हृदयम्','दिल','body','शरीर'],
+['पिता','पिताजी','relation','रिश्ते'],['माता','माँ','relation','रिश्ते'],['भ्राता','भाई','relation','रिश्ते'],['भगिनी','बहन','relation','रिश्ते'],['पुत्रः','बेटा','relation','रिश्ते'],['पुत्री','बेटी','relation','रिश्ते'],['गुरुः','गुरु / शिक्षक','relation','रिश्ते'],['मित्रम्','दोस्त','relation','रिश्ते'],
+['पर्वतः','पहाड़','nature','प्रकृति'],['नदी','नदी','nature','प्रकृति'],['समुद्रः','समुद्र','nature','प्रकृति'],['वृक्षः','पेड़','nature','प्रकृति'],['सूर्यः','सूरज','nature','प्रकृति'],['चन्द्रः','चाँद','nature','प्रकृति'],['तारा','तारा','nature','प्रकृति'],['मेघः','बादल','nature','प्रकृति'],['वर्षा','बारिश','nature','प्रकृति'],['वायुः','हवा','nature','प्रकृति'],
+['विद्यालयः','स्कूल','school','विद्यालय'],['पुस्तकम्','किताब','school','विद्यालय'],['लेखनी','कलम','school','विद्यालय'],['पुस्तकालयः','लाइब्रेरी','school','विद्यालय'],['छात्रः','विद्यार्थी','school','विद्यालय'],['शिक्षकः','शिक्षक','school','विद्यालय'],['पाठः','पाठ','school','विद्यालय'],
+['चषकः','गिलास','kitchen','पाकशाला'],['कटाहः','कड़ाही','kitchen','पाकशाला'],['तण्डुलः','चावल','kitchen','पाकशाला'],['गोधूमः','गेहूँ','kitchen','पाकशाला'],['दुग्धम्','दूध','kitchen','पाकशाला'],['घृतम्','घी','kitchen','पाकशाला'],['लवणम्','नमक','kitchen','पाकशाला'],['शर्करा','चीनी','kitchen','पाकशाला'],
+['आम्रफलम्','आम','fruit','फलानि'],['जम्बूफलम्','जामुन','fruit','फलानि'],['पनसम्','कटहल','fruit','फलानि'],['खर्जूरम्','खजूर','fruit','फलानि'],
+['सूर्यमुखी','सूरजमुखी','flower','पुष्पाणि'],['तुलसी','तुलसी','flower','पुष्पाणि'],['बकुलम्','बकुल','flower','पुष्पाणि'],
+['दूरवाणी','टेलीफोन','modern','आधुनिक यंत्र'],['विमानम्','हवाई जहाज','modern','आधुनिक यंत्र'],['रेलयानम्','ट्रेन','modern','आधुनिक यंत्र'],['मोटरयानम्','कार','modern','आधुनिक यंत्र'],['विद्युत्','बिजली','modern','आधुनिक यंत्र'],['यन्त्रम्','मशीन','modern','आधुनिक यंत्र']
+);
 renderDict(); renderDays(); renderQuiz(); showRoopTopic('pulling');
 </script></body></html>

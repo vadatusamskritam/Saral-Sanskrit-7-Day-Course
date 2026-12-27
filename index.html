@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>सरल संस्कृत - 7 दिवसीय कोर्स | सत्यम् मिश्रा</title>
+<title>सरल संस्कृत - 7 दिवसीय कोर्स + शब्द रूप | सत्यम् मिश्रा</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#fff7e6;color:#222}
 header{background:linear-gradient(135deg,#7c2d12,#f59e0b);color:#fff;padding:22px 14px;text-align:center}
-header h1{font-size:28px}header p{opacity:.95;margin-top:4px}
-.badge{display:inline-block;background:#fff;color:#7c2d12;padding:5px 14px;border-radius:20px;font-weight:bold;margin-top:8px;font-size:13px}
+header h1{font-size:28px}.badge{display:inline-block;background:#fff;color:#7c2d12;padding:5px 14px;border-radius:20px;font-weight:bold;margin-top:8px;font-size:13px}
 nav{display:flex;gap:8px;overflow:auto;padding:10px;background:#fff;position:sticky;top:0;z-index:5}
 nav button{white-space:nowrap;border:2px solid #f59e0b;background:#fff;padding:9px 14px;border-radius:20px;font-weight:bold;cursor:pointer}
 nav button.active{background:#7c2d12;color:#fff}
@@ -14,27 +13,31 @@ nav button.active{background:#7c2d12;color:#fff}
 h2{color:#7c2d12;margin-bottom:8px}h3{margin:10px 0 6px}
 input,select{width:100%;padding:11px;border:2px solid #fcd34d;border-radius:10px;margin:6px 0;font-size:15px}
 button.btn{background:#ea580c;color:#fff;border:none;padding:12px 16px;border-radius:12px;font-weight:bold;cursor:pointer;width:100%;margin-top:8px}
-button.btn2{background:#16a34a;color:#fff;border:none;padding:11px;border-radius:10px;font-weight:bold;cursor:pointer}
+button.btn2{background:#16a34a;color:#fff;border:none;padding:10px 14px;border-radius:10px;font-weight:bold;cursor:pointer;margin:4px 2px}
+button.btnBlue{background:#1e3a8a;color:#fff;border:none;padding:10px 14px;border-radius:10px;font-weight:bold;cursor:pointer;margin:4px 2px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
 .item{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px;cursor:pointer}
-.item b{color:#7c2d12}.item small{color:#666}
+.item.blue{background:#eff6ff;border-color:#bfdbfe}.item b{color:#7c2d12}.item.blue b{color:#1e3a8a}.item small{color:#666}
 .tag{display:inline-block;background:#fef3c7;padding:3px 9px;border-radius:20px;font-size:12px;margin:2px}
 .q{margin:10px 0}.q label{display:block;background:#fffbeb;padding:9px;border-radius:10px;margin:5px 0;cursor:pointer;border:1px solid #fde68a}
 .hidden{display:none}
-#drawer{position:fixed;right:0;top:0;width:min(440px,95vw);height:100%;background:#fff;box-shadow:-5px 0 20px #0003;padding:18px;overflow:auto;z-index:99}
+#drawer{position:fixed;right:0;top:0;width:min(460px,95vw);height:100%;background:#fff;box-shadow:-5px 0 20px #0003;padding:18px;overflow:auto;z-index:99}
 #drawer .close{float:right;background:#111;color:#fff;border:none;padding:6px 12px;border-radius:8px}
 .cert{border:4px double #b45309;padding:20px;text-align:center;background:#fffbeb;border-radius:12px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+table th,table td{border:1px solid #93c5fd;padding:8px;text-align:center}table th{background:#1e3a8a;color:#fff}table td:first-child{background:#eff6ff;font-weight:bold;text-align:left}
 @media print{body *{visibility:hidden}#printArea,#printArea *{visibility:visible}#printArea{position:absolute;left:0;top:0;width:100%}}
-@media(max-width:600px){.grid,.grid3{grid-template-columns:1fr}}
+@media(max-width:600px){.grid,.grid3{grid-template-columns:1fr}table{font-size:12px}}
 </style></head>
 <body>
-<header><div style="font-size:40px">🕉️</div><h1>सरल संस्कृत</h1><p>7-दिवसीय डिजिटल कोर्स • संस्कृत सीखो, आसान भाषा में</p><div class="badge">✦ सत्यम् मिश्रा • GOLD MEDALIST ✦</div><p style="margin-top:8px;font-size:13px">संस्कृत संवर्धन • ज्ञान दान • धर्म रक्षा</p></header>
+<header><div style="font-size:40px">🕉️</div><h1>सरल संस्कृत</h1><p>7-दिवसीय डिजिटल कोर्स + शब्द रूप • संस्कृत सीखो, आसान भाषा में</p><div class="badge">✦ सत्यम् मिश्रा • GOLD MEDALIST ✦</div><p style="margin-top:8px;font-size:13px">संस्कृत संवर्धन • ज्ञान दान • धर्म रक्षा</p></header>
 
 <nav id="tabs">
 <button class="active" onclick="show('home',this)">🏠 Home</button>
 <button onclick="show('dict',this)">📖 शब्दकोश</button>
 <button onclick="show('course',this)">📚 7-दिवसीय कोर्स</button>
-<button onclick="show('quiz',this)">📝 7-Day Quiz</button>
+<button onclick="show('shabdroop',this)">📘 शब्द रूप</button>
+<button onclick="show('quiz',this)">📝 Quiz</button>
 <button onclick="show('cert',this)">🏆 प्रमाण पत्र</button>
 <button onclick="show('daan',this)">🙏 दान</button>
 </nav>
@@ -42,40 +45,40 @@ button.btn2{background:#16a34a;color:#fff;border:none;padding:11px;border-radius
 <div class="wrap">
 <!-- HOME -->
 <div id="home">
-<div class="card"><h2>🙏 नमस्ते! स्वागतम्!</h2><p>7 दिन में संस्कृत की नींव पक्की करो। रोज़ 15 मिनट - वर्णमाला, शब्द, वाक्य, श्लोक और बातचीत।</p><div class="grid3" style="margin-top:10px"><div class="item" onclick="show('course',document.querySelectorAll('nav button')[2])"><b>📚 7 दिन</b><br><small>Day-wise Course</small></div><div class="item" onclick="show('dict',document.querySelectorAll('nav button')[1])"><b>📖 100+ शब्द</b><br><small>Dictionary</small></div><div class="item" onclick="show('quiz',document.querySelectorAll('nav button')[3])"><b>📝 Quiz</b><br><small>Self Test</small></div></div>
-<p style="margin-top:10px"><span class="tag">✦ वर्णमाला</span><span class="tag">✦ शब्द</span><span class="tag">✦ वाक्य</span><span class="tag">✦ श्लोक</span><span class="tag">✦ संभाषण</span></p></div>
+<div class="card"><h2>🙏 नमस्ते! स्वागतम्!</h2><p>7 दिन में संस्कृत की नींव पक्की करो। रोज़ 15 मिनट - वर्णमाला, शब्द, वाक्य, श्लोक और बातचीत।</p>
+<div class="grid3" style="margin-top:10px">
+<div class="item" onclick="show('course',document.querySelectorAll('nav button')[2])"><b>📚 7 दिन</b><br><small>Day-wise Course</small></div>
+<div class="item blue" onclick="show('shabdroop',document.querySelectorAll('nav button')[3])"><b>📘 शब्द रूप</b><br><small>सभी शब्द रूप Topic-wise</small></div>
+<div class="item" onclick="show('dict',document.querySelectorAll('nav button')[1])"><b>📖 शब्दकोश</b><br><small>100+ शब्द</small></div>
+</div><p style="margin-top:10px"><span class="tag">✦ वर्णमाला</span><span class="tag">✦ शब्द</span><span class="tag">✦ शब्द रूप</span><span class="tag">✦ श्लोक</span><span class="tag">✦ संभाषण</span></p></div>
 <div class="card"><h2>👨‍🏫 आचार्य परिचय</h2><p><b>सत्यम् मिश्रा</b> - GOLD MEDALIST, संस्कृत शिक्षक। उद्देश्य: संस्कृत को हर घर तक, सरल हिंदी में पहुँचाना।</p><p style="margin-top:8px">📍 ओराई, उत्तर प्रदेश • 🕉️ संस्कृत संवर्धन मिशन</p></div>
-<div class="card"><h2>⭐ आज का श्लोक</h2><p style="font-size:18px"><b>विद्या ददाति विनयम्</b></p><p>विद्या विनम्रता देती है। विनम्रता से योग्यता, योग्यता से धन, धन से धर्म और धर्म से सुख मिलता है।</p><button class="btn2" onclick="speak('विद्या ददाति विनयम्')">🔊 सुनो</button></div>
+<div class="card"><h2>⭐ आज का श्लोक</h2><p style="font-size:18px"><b>विद्या ददाति विनयम्</b></p><p>विद्या विनम्रता देती है।</p><button class="btn2" onclick="speak('विद्या ददाति विनयम्')">🔊 सुनो</button></div>
 </div>
 
 <!-- DICTIONARY -->
-<div id="dict" class="hidden">
-<div class="card"><h2>📖 संस्कृत - हिंदी शब्दकोश</h2>
-<input id="search" placeholder="🔍 खोजो - जैसे: आम, कमल, कंप्यूटर..." oninput="renderDict()">
-<select id="filter" onchange="renderDict()"><option value="all">सभी श्रेणी</option><option value="kitchen">🍳 रसोई के साधन</option><option value="fruit">🍎 फल</option><option value="flower">🌸 पुष्प</option><option value="modern">💻 आधुनिक यंत्र</option><option value="basic">📘 मूल शब्द</option></select>
-<div id="dictList" class="grid" style="margin-top:10px"></div></div>
-</div>
+<div id="dict" class="hidden"><div class="card"><h2>📖 संस्कृत - हिंदी शब्दकोश</h2><input id="search" placeholder="🔍 खोजो - जैसे: आम, कमल, कंप्यूटर..." oninput="renderDict()"><select id="filter" onchange="renderDict()"><option value="all">सभी श्रेणी</option><option value="kitchen">🍳 रसोई के साधन</option><option value="fruit">🍎 फल</option><option value="flower">🌸 पुष्प</option><option value="modern">💻 आधुनिक यंत्र</option><option value="basic">📘 मूल शब्द</option></select><div id="dictList" class="grid" style="margin-top:10px"></div></div></div>
 
 <!-- COURSE -->
 <div id="course" class="hidden"><div class="card"><h2>📚 7-दिवसीय कोर्स</h2><p>किसी भी दिन पर क्लिक करो - विस्तृत जानकारी + Q&A + अभ्यास + Self Test खुलेगा।</p><div id="days"></div></div></div>
+
+<!-- SHABD ROOP - NEW INSIDE SAME PORTAL -->
+<div id="shabdroop" class="hidden">
+<div class="card"><h2>📘 शब्द रूप - Topic Wise</h2><p>शब्द रूप = 7 विभक्ति x 3 वचन = 21 रूप। पहले Topic चुनो, फिर शब्द चुनो, पूरी Table खुलेगी।</p>
+<input id="roopSearch" placeholder="🔍 शब्द रूप खोजो - राम, लता, नदी, अस्मद्..." oninput="searchRoop()"><div id="roopSearchRes" style="margin-top:8px"></div>
+<div style="margin-top:10px"><button class="btnBlue" onclick="showRoopTopic('pulling')">👦 पुल्लिंग</button><button class="btnBlue" onclick="showRoopTopic('stree')">👧 स्त्रीलिंग</button><button class="btnBlue" onclick="showRoopTopic('napun')">⚪ नपुंसक</button><button class="btnBlue" onclick="showRoopTopic('sarva')">👉 सर्वनाम</button></div>
+<div style="margin-top:10px"><p><b>7 विभक्ति:</b> 1.प्रथमा-ने 2.द्वितीया-को 3.तृतीया-से 4.चतुर्थी-के लिए 5.पंचमी-से 6.षष्ठी-का 7.सप्तमी-में + सम्बोधन-हे!</p></div>
+<div id="roopTopicBox" style="margin-top:12px"></div></div>
+<div class="card"><h2>⭐ आज का शब्द रूप - रामः</h2><p><b>रामः रामौ रामाः</b> - राम ने, राम को, राम से...</p><button class="btn2" onclick="speak('रामः रामौ रामाः')">🔊 सुनो</button><button class="btnBlue" onclick="openRoop('राम','pulling')">📖 पूरी Table देखो</button></div>
+</div>
 
 <!-- QUIZ -->
 <div id="quiz" class="hidden"><div class="card"><h2>📝 7-Divasiya Quiz - Self Test</h2><p id="quizScore">Score: 0 / 7</p><div id="quizBox"></div><button class="btn" onclick="checkQuiz()">✅ उत्तर जांचो</button><p id="quizResult" style="margin-top:10px;font-weight:bold"></p></div></div>
 
 <!-- CERT -->
-<div id="cert" class="hidden"><div class="card"><h2>🏆 प्रमाण पत्र जनरेटर</h2><input id="certName" placeholder="अपना नाम लिखो - जैसे Satyam Mishra"><input id="certCity" placeholder="शहर / गाँव - जैसे Orai"><button class="btn" onclick="makeCert()">🎓 प्रमाण पत्र बनाओ</button>
-<div id="printArea" style="margin-top:14px"><div id="certBox" class="cert hidden"><div style="font-size:36px">🕉️</div><h2>प्रमाण पत्र - CERTIFICATE</h2><p>सरल संस्कृत - 7 दिवसीय डिजिटल कोर्स</p><h3 id="cName" style="font-size:24px;color:#7c2d12"></h3><p id="cCity"></p><p>इन्होंने संस्कृत का 7-दिवसीय कोर्स सफलतापूर्वक पूर्ण किया।</p><p>Quiz Score: <b id="cScore">-</b></p><p style="margin-top:12px">✍️ सत्यम् मिश्रा (GOLD MEDALIST) &nbsp; | &nbsp; 🕉️ सरल संस्कृत</p></div></div>
-<button class="btn2" onclick="window.print()" style="margin-top:10px">🖨️ Print / PDF Save करो</button></div></div>
+<div id="cert" class="hidden"><div class="card"><h2>🏆 प्रमाण पत्र जनरेटर</h2><input id="certName" placeholder="अपना नाम लिखो"><input id="certCity" placeholder="शहर / गाँव - जैसे Orai"><button class="btn" onclick="makeCert()">🎓 प्रमाण पत्र बनाओ</button><div id="printArea" style="margin-top:14px"><div id="certBox" class="cert hidden"><div style="font-size:36px">🕉️</div><h2>प्रमाण पत्र</h2><p>सरल संस्कृत - 7 दिवसीय डिजिटल कोर्स</p><h3 id="cName" style="font-size:24px;color:#7c2d12"></h3><p id="cCity"></p><p>इन्होंने संस्कृत का 7-दिवसीय कोर्स सफलतापूर्वक पूर्ण किया।</p><p>Quiz Score: <b id="cScore">-</b></p><p style="margin-top:12px">✍️ सत्यम् मिश्रा (GOLD MEDALIST)</p></div></div><button class="btn2" onclick="window.print()" style="margin-top:10px">🖨️ Print / PDF</button></div></div>
 
 <!-- DAAN -->
-<div id="daan" class="hidden">
-<div class="card"><h2>🙏 संस्कृत संवर्धन दान</h2><p>आपका दान संस्कृत पुस्तक, पाठशाला और गरीब बच्चों की शिक्षा में लगेगा।</p>
-<input id="donorName" placeholder="दाता का नाम"><input id="donorAmt" type="number" placeholder="राशि ₹ - जैसे 101"><select id="donorMode"><option>UPI</option><option>Cash</option><option>Bank Transfer</option></select>
-<button class="btn" onclick="makeReceipt()">🧾 दान पावती बनाओ</button>
-<div id="printArea2" style="margin-top:14px"><div id="receiptBox" class="card hidden" style="border:2px dashed #7c2d12;text-align:center"><h2>🧾 दान पावती - RECEIPT</h2><p>सरल संस्कृत संवर्धन मिशन</p><p>पावती नं: <b id="rNo"></b> | दिनांक: <b id="rDate"></b></p><h3 id="rName"></h3><p>राशि: <b id="rAmt"></b> | माध्यम: <b id="rMode"></b></p><p>🙏 धन्यवाद! आपका दान संस्कृत सेवा में समर्पित है।</p><p>✍️ सत्यम् मिश्रा - GOLD MEDALIST</p></div></div>
-<button class="btn2" onclick="printReceipt()">🖨️ पावती प्रिंट करो</button></div>
-<div class="card"><h3>💡 दान क्यों?</h3><p>• 1 किताब = ₹101 • 1 बच्चे की फीस = ₹501 • 1 पाठशाला = ₹1100</p></div>
-</div>
+<div id="daan" class="hidden"><div class="card"><h2>🙏 संस्कृत संवर्धन दान</h2><p>आपका दान पुस्तक, पाठशाला और गरीब बच्चों की शिक्षा में लगेगा।</p><input id="donorName" placeholder="दाता का नाम"><input id="donorAmt" type="number" placeholder="राशि ₹ - जैसे 101"><select id="donorMode"><option>UPI</option><option>Cash</option><option>Bank Transfer</option></select><button class="btn" onclick="makeReceipt()">🧾 दान पावती बनाओ</button><div id="printArea2" style="margin-top:14px"><div id="receiptBox" class="card hidden" style="border:2px dashed #7c2d12;text-align:center"><h2>🧾 दान पावती</h2><p>सरल संस्कृत संवर्धन मिशन</p><p>पावती नं: <b id="rNo"></b> | दिनांक: <b id="rDate"></b></p><h3 id="rName"></h3><p>राशि: <b id="rAmt"></b> | माध्यम: <b id="rMode"></b></p><p>🙏 धन्यवाद! आपका दान संस्कृत सेवा में समर्पित है।</p><p>✍️ सत्यम् मिश्रा - GOLD MEDALIST</p></div></div><button class="btn2" onclick="printReceipt()">🖨️ पावती प्रिंट करो</button></div></div>
 </div>
 
 <div id="drawer" class="hidden"><button class="close" onclick="closeDrawer()">✕ बंद</button><div id="drawerContent"></div></div>
@@ -86,62 +89,53 @@ let dict=[
 ['स्थाली','पतीला / तवा','kitchen','पाकशाला'],['दर्वी','कलछी','kitchen','पाकशाला'],['पेषणी','सिल-बट्टा','kitchen','पाकशाला'],['चषकः','गिलास','kitchen','पाकशाला'],['उदञ्चनम्','मग / लोटा','kitchen','पाकशाला'],['सूक्ष्मपात्रम्','कटोरी','kitchen','पाकशाला'],['प्रज्वालकः','लाइटर / माचिस','kitchen','पाकशाला'],
 ['आम्रम्','आम','fruit','फलानि'],['कदलीफलम्','केला','fruit','फलानि'],['दाडिमम्','अनार','fruit','फलानि'],['सेवफलम्','सेब','fruit','फलानि'],['द्राक्षा','अंगूर','fruit','फलानि'],['नारिकेलम्','नारियल','fruit','फलानि'],
 ['कमलम्','कमल','flower','पुष्पाणि'],['गुलाबः','गुलाब','flower','पुष्पाणि'],['मल्लिका','चमेली','flower','पुष्पाणि'],['जपाकुसुमम्','गुड़हल','flower','पुष्पाणि'],['स्थूलपुष्पम्','गेंदा','flower','पुष्पाणि'],['चम्पकः','चंपा','flower','पुष्पाणि'],
-['सङ्गणकः','कंप्यूटर','modern','आधुनिक यंत्र'],['दूरभाषयन्त्रम्','स्मार्टफोन','modern','आधुनिक यंत्र'],['दूरदर्शनम्','टीवी','modern','आधुनिक यंत्र'],['शीतकयन्त्रम्','फ्रिज','modern','आधुनिक यंत्र'],['वैद्युतचूलिका','इंडक्शन / इलेक्ट्रिक स्टोव','modern','आधुनिक यंत्र'],['ध्वनिविस्तारकः','स्पीकर','modern','आधुनिक यंत्र'],
+['सङ्गणकः','कंप्यूटर','modern','आधुनिक यंत्र'],['दूरभाषयन्त्रम्','स्मार्टफोन','modern','आधुनिक यंत्र'],['दूरदर्शनम्','टीवी','modern','आधुनिक यंत्र'],['शीतकयन्त्रम्','फ्रिज','modern','आधुनिक यंत्र'],['वैद्युतचूलिका','इंडक्शन','modern','आधुनिक यंत्र'],['ध्वनिविस्तारकः','स्पीकर','modern','आधुनिक यंत्र'],
 ['जलम्','पानी','basic','मूल'],['गृहम्','घर','basic','मूल'],['पुस्तकम्','किताब','basic','मूल'],['मित्रम्','दोस्त','basic','मूल'],['सूर्यः','सूरज','basic','मूल'],['चन्द्रः','चाँद','basic','मूल']
 ];
 let daysData=[
-{t:"Day 1 - वर्णमाला",d:"अ से ज्ञ तक स्वर + व्यंजन। उच्चारण सीखो।",qa:[["अ क्या है?","पहला स्वर"],["क् + अ = ?","क"]],ex:"अहम् गच्छामि = मैं जाता हूँ"},
-{t:"Day 2 - शब्द - घर & रसोई",d:"घर और रसोई के 30 शब्द। स्थाली, दर्वी, गृहम् आदि।",qa:[["स्थाली का अर्थ?","पतीला"],["दर्वी क्या है?","कलछी"]],ex:"मम गृहम् सुन्दरम् अस्ति = मेरा घर सुंदर है"},
-{t:"Day 3 - फल, पुष्प, प्रकृति",d:"फल और फूलों के नाम + वाक्य बनाना।",qa:[["आम्रम् = ?","आम"],["कमलम् = ?","कमल"]],ex:"आम्रम् मधुरम् अस्ति = आम मीठा है"},
-{t:"Day 4 - सर्वनाम + क्रिया",d:"अहम्, त्वम्, सः - मैं, तुम, वह। गच्छामि, पठामि।",qa:[["अहम् = ?","मैं"],["पठामि = ?","मैं पढ़ता हूँ"]],ex:"अहं पुस्तकं पठामि = मैं किताब पढ़ता हूँ"},
-{t:"Day 5 - आधुनिक यंत्र",d:"कंप्यूटर, फोन, टीवी को संस्कृत में बोलो।",qa:[["सङ्गणकः = ?","कंप्यूटर"],["दूरभाषयन्त्रम् = ?","फोन"]],ex:"अहं सङ्गणकेन पठामि = मैं कंप्यूटर से पढ़ता हूँ"},
-{t:"Day 6 - श्लोक + संभाषण",d:"2 श्लोक याद + रोज़ की बातचीत - नमस्ते, धन्यवाद, कथम् असि?",qa:[["नमस्ते का संस्कृत?","नमस्ते"],["धन्यवाद = ?","धन्यवादः"]],ex:"त्वं कथम् असि? = तुम कैसे हो?"},
-{t:"Day 7 - परीक्षा + प्रमाण पत्र",d:"Revision + Quiz + Certificate। 7 दिन का पूरा कोर्स खत्म।",qa:[["विद्या ददाति ?","विनयम्"],["सत्यम् मिश्रा कौन?","GOLD MEDALIST आचार्य"]],ex:"जयतु संस्कृतम् = संस्कृत की जय हो"}
+{t:"Day 1 - वर्णमाला",d:"अ से ज्ञ तक स्वर + व्यंजन।",qa:[["अ क्या है?","पहला स्वर"],["क् + अ = ?","क"]],ex:"अहम् गच्छामि = मैं जाता हूँ"},
+{t:"Day 2 - घर & रसोई",d:"घर और रसोई के शब्द।",qa:[["स्थाली = ?","पतीला"],["दर्वी = ?","कलछी"]],ex:"मम गृहम् सुन्दरम् अस्ति = मेरा घर सुंदर है"},
+{t:"Day 3 - फल, पुष्प",d:"फल और फूलों के नाम।",qa:[["आम्रम् = ?","आम"],["कमलम् = ?","कमल"]],ex:"आम्रम् मधुरम् अस्ति = आम मीठा है"},
+{t:"Day 4 - सर्वनाम + क्रिया",d:"अहम्, त्वम्, सः।",qa:[["अहम् = ?","मैं"],["पठामि = ?","मैं पढ़ता हूँ"]],ex:"अहं पुस्तकं पठामि = मैं किताब पढ़ता हूँ"},
+{t:"Day 5 - आधुनिक यंत्र",d:"कंप्यूटर, फोन, टीवी।",qa:[["सङ्गणकः = ?","कंप्यूटर"],["दूरभाषयन्त्रम् = ?","फोन"]],ex:"अहं सङ्गणकेन पठामि = मैं कंप्यूटर से पढ़ता हूँ"},
+{t:"Day 6 - श्लोक + संभाषण",d:"श्लोक + बातचीत।",qa:[["नमस्ते = ?","नमस्ते"],["धन्यवाद = ?","धन्यवादः"]],ex:"त्वं कथम् असि? = तुम कैसे हो?"},
+{t:"Day 7 - परीक्षा + प्रमाण पत्र",d:"Revision + Quiz + Certificate।",qa:[["विद्या ददाति ?","विनयम्"],["सत्यम् मिश्रा कौन?","GOLD MEDALIST"]],ex:"जयतु संस्कृतम् = संस्कृत की जय हो"}
 ];
 let quizQ=[
 {q:"आम्रम् का अर्थ?",o:["आम","केला","सेब"],a:0},{q:"सङ्गणकः क्या है?",o:["फोन","कंप्यूटर","टीवी"],a:1},{q:"कमलम् = ?",o:["गुलाब","कमल","चमेली"],a:1},{q:"अहम् = ?",o:["तुम","वह","मैं"],a:2},{q:"दर्वी = ?",o:["कलछी","पतीला","गिलास"],a:0},{q:"दूरदर्शनम् = ?",o:["फ्रिज","टीवी","स्पीकर"],a:1},{q:"विद्या ददाति ___ ?",o:["धनम्","विनयम्","सुखम्"],a:1}
 ];
-let quizScore=0;
-function show(id,btn){document.querySelectorAll('.wrap > div').forEach(d=>d.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0);}
-function renderDict(){
- let s=(document.getElementById('search').value||'').toLowerCase(), f=document.getElementById('filter').value;
- let list=dict.filter(x=>(f=='all'||x[2]==f)&&(x[0].includes(s)||x[1].toLowerCase().includes(s)||s==''));
- document.getElementById('dictList').innerHTML=list.map(x=>`<div class="item" onclick="openTopic('${x[0]}','${x[1]}','${x[3]}')"><b>${x[0]}</b><br>${x[1]}<br><small>${x[3]} • बोलने के लिए क्लिक करो 🔊</small></div>`).join('')||'<p>कोई शब्द नहीं मिला</p>';
-}
-function openTopic(title,meaning,cat){
- document.getElementById('drawer').classList.remove('hidden');
- document.getElementById('drawerContent').innerHTML=`<h2>${title}</h2><p><b>अर्थ:</b> ${meaning}</p><p><b>श्रेणी:</b> ${cat}</p><h3>📝 अभ्यास वाक्य</h3><p>मम समीपे ${title} अस्ति = मेरे पास ${meaning} है।</p><button class="btn2" onclick="speak('${title}')">🔊 उच्चारण सुनो</button><h3>❓ प्रश्नोत्तरी</h3><p><b>Q:</b> ${title} का अर्थ क्या है?<br><b>A:</b> ${meaning}</p><h3>✍️ Self-Test</h3><p>इस शब्द को 3 बार बोलो और 1 वाक्य बनाओ।</p><label><input type="checkbox" onchange="alert('शाबाश! ✅ अभ्यास पूरा')"> मैंने अभ्यास कर लिया</label>`;
-}
-function closeDrawer(){document.getElementById('drawer').classList.add('hidden');}
-function speak(t){try{let u=new SpeechSynthesisUtterance(t);u.lang='hi-IN';speechSynthesis.speak(u);}catch(e){alert(t);}}
-function renderDays(){
- document.getElementById('days').innerHTML=daysData.map((d,i)=>`<div class="item" style="margin-bottom:10px" onclick="openDay(${i})"><b>${d.t}</b><br><small>${d.d}</small><br><span style="color:#ea580c;font-weight:bold">विस्तृत देखें →</span></div>`).join('');
-}
-function openDay(i){
- let d=daysData[i];
- document.getElementById('drawer').classList.remove('hidden');
- document.getElementById('drawerContent').innerHTML=`<h2>${d.t}</h2><p>${d.d}</p><h3>📖 विस्तृत जानकारी</h3><p>इस दिन में ${d.d} रोज़ 15 मिनट अभ्यास करो। पहले सुनो, फिर बोलो, फिर लिखो।</p><h3>❓ प्रश्नोत्तरी</h3>${d.qa.map(q=>`<p><b>Q:</b> ${q[0]}<br><b>A:</b> ${q[1]}</p>`).join('')}<h3>✍️ अभ्यास वाक्य</h3><p>${d.ex}</p><button class="btn2" onclick="speak('${d.ex}')">🔊 वाक्य सुनो</button><h3>✅ Self-Test</h3><label><input type="checkbox" onchange="alert('Day ${i+1} पूरा! 🎉')"> मैंने Day ${i+1} पूरा कर लिया</label><br><button class="btn" onclick="show('quiz',document.querySelectorAll('nav button')[3]);closeDrawer()">📝 Quiz दो</button>`;
-}
-function renderQuiz(){
- document.getElementById('quizBox').innerHTML=quizQ.map((q,i)=>`<div class="q"><b>${i+1}. ${q.q}</b>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join('')}</div>`).join('');
-}
-function checkQuiz(){
- let s=0; quizQ.forEach((q,i)=>{let el=document.querySelector(`input[name="q${i}"]:checked`); if(el&&+el.value==q.a) s++;});
- quizScore=s; document.getElementById('quizScore').innerText='Score: '+s+' / 7'; document.getElementById('quizResult').innerText = s>=5 ? '🎉 बधाई हो! पास हो गए! अब Certificate बनाओ।' : '💪 और अभ्यास करो, फिर से Try करो।';
- document.getElementById('cScore').innerText=s+'/7';
-}
-function makeCert(){
- let n=document.getElementById('certName').value.trim(); if(!n){alert('नाम लिखो');return;}
- document.getElementById('certBox').classList.remove('hidden');
- document.getElementById('cName').innerText=n; document.getElementById('cCity').innerText=document.getElementById('certCity').value||'भारत';
- alert('प्रमाण पत्र बन गया! 🎓');
-}
-function makeReceipt(){
- let n=document.getElementById('donorName').value.trim(), a=document.getElementById('donorAmt').value; if(!n||!a){alert('नाम और राशि लिखो');return;}
- document.getElementById('receiptBox').classList.remove('hidden');
- document.getElementById('rNo').innerText='SS-'+Date.now().toString().slice(-6); document.getElementById('rDate').innerText=new Date().toLocaleDateString('hi-IN');
- document.getElementById('rName').innerText=n; document.getElementById('rAmt').innerText='₹'+a; document.getElementById('rMode').innerText=document.getElementById('donorMode').value;
-}
-function printReceipt(){let r=document.getElementById('receiptBox').innerHTML; let w=window.open(''); w.document.write('<html><body>'+r+'</body></html>'); w.document.close(); w.print();}
-renderDict(); renderDays(); renderQuiz();
-</script></body></html>
+// --- SHABD ROOP DATA - TOPIC WISE ---
+let roopData={
+pulling:{
+"राम":[["रामः","रामौ","रामाः"],["रामम्","रामौ","रामान्"],["रामेण","रामाभ्याम्","रामैः"],["रामाय","रामाभ्याम्","रामेभ्यः"],["रामात्","रामाभ्याम्","रामेभ्यः"],["रामस्य","रामयोः","रामाणाम्"],["रामे","रामयोः","रामेषु"],["हे राम","हे रामौ","हे रामाः"]],
+"बालक":[["बालकः","बालकौ","बालकाः"],["बालकम्","बालकौ","बालकान्"],["बालकेन","बालकाभ्याम्","बालकैः"],["बालकाय","बालकाभ्याम्","बालकेभ्यः"],["बालकात्","बालकाभ्याम्","बालकेभ्यः"],["बालकस्य","बालकयोः","बालकानाम्"],["बालके","बालकयोः","बालकेषु"],["हे बालक","हे बालकौ","हे बालकाः"]],
+"कृष्ण":[["कृष्णः","कृष्णौ","कृष्णाः"],["कृष्णम्","कृष्णौ","कृष्णान्"],["कृष्णेन","कृष्णाभ्याम्","कृष्णैः"],["कृष्णाय","कृष्णाभ्याम्","कृष्णेभ्यः"],["कृष्णात्","कृष्णाभ्याम्","कृष्णेभ्यः"],["कृष्णस्य","कृष्णयोः","कृष्णानाम्"],["कृष्णे","कृष्णयोः","कृष्णेषु"],["हे कृष्ण","हे कृष्णौ","हे कृष्णाः"]],
+"गुरु":[["गुरुः","गुरू","गुरवः"],["गुरुम्","गुरू","गुरून्"],["गुरुणा","गुरुभ्याम्","गुरुभिः"],["गुरवे","गुरुभ्याम्","गुरुभ्यः"],["गुरोः","गुरुभ्याम्","गुरुभ्यः"],["गुरोः","गुर्वोः","गुरूणाम्"],["गुरौ","गुर्वोः","गुरुषु"],["हे गुरो","हे गुरू","हे गुरवः"]],
+"कवि":[["कविः","कवी","कवयः"],["कविम्","कवी","कवीन्"],["कविना","कविभ्याम्","कविभिः"],["कवये","कविभ्याम्","कविभ्यः"],["कवेः","कविभ्याम्","कविभ्यः"],["कवेः","कव्योः","कवीनाम्"],["कवौ","कव्योः","कविषु"],["हे कवे","हे कवी","हे कवयः"]],
+"पिता":[["पिता","पितरौ","पितरः"],["पितरम्","पितरौ","पितॄन्"],["पित्रा","पितृभ्याम्","पितृभिः"],["पित्रे","पितृभ्याम्","पितृभ्यः"],["पितुः","पितृभ्याम्","पितृभ्यः"],["पितुः","पित्रोः","पितॄणाम्"],["पितरि","पित्रोः","पितृषु"],["हे पितः","हे पितरौ","हे पितरः"]],
+"राजा":[["राजा","राजानौ","राजानः"],["राजानम्","राजानौ","राज्ञः"],["राज्ञा","राजभ्याम्","राजभिः"],["राज्ञे","राजभ्याम्","राजभ्यः"],["राज्ञः","राजभ्याम्","राजभ्यः"],["राज्ञः","राज्ञोः","राज्ञाम्"],["राज्ञि","राज्ञोः","राजसु"],["हे राजन्","हे राजानौ","हे राजानः"]],
+"सूर्य":[["सूर्यः","सूर्यौ","सूर्याः"],["सूर्यम्","सूर्यौ","सूर्यान्"],["सूर्येण","सूर्याभ्याम्","सूर्यैः"],["सूर्याय","सूर्याभ्याम्","सूर्येभ्यः"],["सूर्यात्","सूर्याभ्याम्","सूर्येभ्यः"],["सूर्यस्य","सूर्ययोः","सूर्याणाम्"],["सूर्ये","सूर्ययोः","सूर्येषु"],["हे सूर्य","हे सूर्यौ","हे सूर्याः"]],
+"देव":[["देवः","देवौ","देवाः"],["देवम्","देवौ","देवान्"],["देवेन","देवाभ्याम्","देवैः"],["देवाय","देवाभ्याम्","देवेभ्यः"],["देवात्","देवाभ्याम्","देवेभ्यः"],["देवस्य","देवयोः","देवानाम्"],["देवे","देवयोः","देवेषु"],["हे देव","हे देवौ","हे देवाः"]],
+"छात्र":[["छात्रः","छात्रौ","छात्राः"],["छात्रम्","छात्रौ","छात्रान्"],["छात्रेण","छात्राभ्याम्","छात्रैः"],["छात्राय","छात्राभ्याम्","छात्रेभ्यः"],["छात्रात्","छात्राभ्याम्","छात्रेभ्यः"],["छात्रस्य","छात्रयोः","छात्राणाम्"],["छात्रे","छात्रयोः","छात्रेषु"],["हे छात्र","हे छात्रौ","हे छात्राः"]],
+"वृक्ष":[["वृक्षः","वृक्षौ","वृक्षाः"],["वृक्षम्","वृक्षौ","वृक्षान्"],["वृक्षेण","वृक्षाभ्याम्","वृक्षैः"],["वृक्षाय","वृक्षाभ्याम्","वृक्षेभ्यः"],["वृक्षात्","वृक्षाभ्याम्","वृक्षेभ्यः"],["वृक्षस्य","वृक्षयोः","वृक्षाणाम्"],["वृक्षे","वृक्षयोः","वृक्षेषु"],["हे वृक्ष","हे वृक्षौ","हे वृक्षाः"]]
+},
+stree:{
+"लता":[["लता","लते","लताः"],["लताम्","लते","लताः"],["लतया","लताभ्याम्","लताभिः"],["लतायै","लताभ्याम्","लताभ्यः"],["लतायाः","लताभ्याम्","लताभ्यः"],["लतायाः","लतयोः","लतानाम्"],["लतायाम्","लतयोः","लतासु"],["हे लते","हे लते","हे लताः"]],
+"नदी":[["नदी","नद्यौ","नद्यः"],["नदीम्","नद्यौ","नदीः"],["नद्या","नदीभ्याम्","नदीभिः"],["नद्यै","नदीभ्याम्","नदीभ्यः"],["नद्याः","नदीभ्याम्","नदीभ्यः"],["नद्याः","नद्योः","नदीनाम्"],["नद्याम्","नद्योः","नदीषु"],["हे नदि","हे नद्यौ","हे नद्यः"]],
+"माता":[["माता","मातरौ","मातरः"],["मातरम्","मातरौ","मातॄः"],["मात्रा","मातृभ्याम्","मातृभिः"],["मात्रे","मातृभ्याम्","मातृभ्यः"],["मातुः","मातृभ्याम्","मातृभ्यः"],["मातुः","मात्रोः","मातॄणाम्"],["मातरि","मात्रोः","मातृषु"],["हे मातः","हे मातरौ","हे मातरः"]],
+"कन्या":[["कन्या","कन्ये","कन्याः"],["कन्याम्","कन्ये","कन्याः"],["कन्यया","कन्याभ्याम्","कन्याभिः"],["कन्यायै","कन्याभ्याम्","कन्याभ्यः"],["कन्यायाः","कन्याभ्याम्","कन्याभ्यः"],["कन्यायाः","कन्ययोः","कन्यानाम्"],["कन्यायाम्","कन्ययोः","कन्यासु"],["हे कन्ये","हे कन्ये","हे कन्याः"]],
+"विद्या":[["विद्या","विद्ये","विद्याः"],["विद्याम्","विद्ये","विद्याः"],["विद्यया","विद्याभ्याम्","विद्याभिः"],["विद्यायै","विद्याभ्याम्","विद्याभ्यः"],["विद्यायाः","विद्याभ्याम्","विद्याभ्यः"],["विद्यायाः","विद्ययोः","विद्यानाम्"],["विद्यायाम्","विद्ययोः","विद्यासु"],["हे विद्ये","हे विद्ये","हे विद्याः"]],
+"गंगा":[["गङ्गा","गङ्गे","गङ्गाः"],["गङ्गाम्","गङ्गे","गङ्गाः"],["गङ्गया","गङ्गाभ्याम्","गङ्गाभिः"],["गङ्गायै","गङ्गाभ्याम्","गङ्गाभ्यः"],["गङ्गायाः","गङ्गाभ्याम्","गङ्गाभ्यः"],["गङ्गायाः","गङ्गयोः","गङ्गानाम्"],["गङ्गायाम्","गङ्गयोः","गङ्गासु"],["हे गङ्गे","हे गङ्गे","हे गङ्गाः"]],
+"धेनु":[["धेनुः","धेनू","धेनवः"],["धेनुम्","धेनू","धेनूः"],["धेन्वा","धेनुभ्याम्","धेनुभिः"],["धेन्वै","धेनुभ्याम्","धेनुभ्यः"],["धेन्वाः","धेनुभ्याम्","धेनुभ्यः"],["धेन्वाः","धेन्वोः","धेनूनाम्"],["धेन्वाम्","धेन्वोः","धेनुषु"],["हे धेनो","हे धेनू","हे धेनवः"]],
+"रमा":[["रमा","रमे","रमाः"],["रमाम्","रमे","रमाः"],["रमया","रमाभ्याम्","रमाभिः"],["रमायै","रमाभ्याम्","रमाभ्यः"],["रमायाः","रमाभ्याम्","रमाभ्यः"],["रमायाः","रमयोः","रमाणाम्"],["रमायाम्","रमयोः","रमासु"],["हे रमे","हे रमे","हे रमाः"]],
+"बुद्धि":[["बुद्धिः","बुद्धी","बुद्धयः"],["बुद्धिम्","बुद्धी","बुद्धीः"],["बुद्ध्या","बुद्धिभ्याम्","बुद्धिभिः"],["बुद्ध्यै","बुद्धिभ्याम्","बुद्धिभ्यः"],["बुद्ध्याः","बुद्धिभ्याम्","बुद्धिभ्यः"],["बुद्ध्याः","बुद्ध्योः","बुद्धीनाम्"],["बुद्ध्याम्","बुद्ध्योः","बुद्धिषु"],["हे बुद्धे","हे बुद्धी","हे बुद्धयः"]],
+"स्त्री":[["स्त्री","स्त्रियौ","स्त्रियः"],["स्त्रियम्","स्त्रियौ","स्त्रीः"],["स्त्रिया","स्त्रीभ्याम्","स्त्रीभिः"],["स्त्रियै","स्त्रीभ्याम्","स्त्रीभ्यः"],["स्त्रियाः","स्त्रीभ्याम्","स्त्रीभ्यः"],["स्त्रियाः","स्त्रियोः","स्त्रीणाम्"],["स्त्रियाम्","स्त्रियोः","स्त्रीषु"],["हे स्त्रि","हे स्त्रियौ","हे स्त्रियः"]]
+},
+napun:{
+"फलम्":[["फलम्","फले","फलानि"],["फलम्","फले","फलानि"],["फलेन","फलाभ्याम्","फलैः"],["फलाय","फलाभ्याम्","फलेभ्यः"],["फलात्","फलाभ्याम्","फलेभ्यः"],["फलस्य","फलयोः","फलानाम्"],["फले","फलयोः","फलेषु"],["हे फल","हे फले","हे फलानि"]],
+"पुस्तकम्":[["पुस्तकम्","पुस्तके","पुस्तकानि"],["पुस्तकम्","पुस्तके","पुस्तकानि"],["पुस्तकेन","पुस्तकाभ्याम्","पुस्तकैः"],["पुस्तकाय","पुस्तकाभ्याम्","पुस्तकेभ्यः"],["पुस्तकात्","पुस्तकाभ्याम्","पुस्तकेभ्यः"],["पुस्तकस्य","पुस्तकयोः","पुस्तकानाम्"],["पुस्तके","पुस्तकयोः","पुस्तकेषु"],["हे पुस्तक","हे पुस्तके","हे पुस्तकानि"]],
+"गृहम्":[["गृहम्","गृहे","गृहाणि"],["गृहम्","गृहे","गृहाणि"],["गृहेण","गृहाभ्याम्","गृहैः"],["गृहाय","गृहाभ्याम्","गृहेभ्यः"],["गृहात्","गृहाभ्याम्","गृहेभ्यः"],["गृहस्य","गृहयोः","गृहाणाम्"],["गृहे","गृहयोः","गृहेषु"],["हे गृह","हे गृहे","हे गृहाणि"]],
+"जलम्":[["जलम्","जले","जलानि"],["जलम्","जले","जलानि"],["जलेन","जलाभ्याम्","जलैः"],["जलाय","जलाभ्याम्","जलेभ्यः"],["जलात्","जलाभ्याम्","जलेभ्यः"],["जलस्य","जलयोः","जलानाम्"],["जले","जलयोः","जलेषु"],["हे जल","हे जले","हे जलानि"]],
+"पुष्पम्":[["पुष्पम्","पुष्पे","पुष्पाणि"],["पुष्पम्","पुष्पे","पुष्पाणि"],["पुष्पेण","पुष्पाभ्याम्","पुष्पैः"],["पुष्पाय","पुष्पाभ्याम्","पुष्पेभ्यः"],["पुष्पात्","पुष्पाभ्याम्","पुष्पेभ्यः"],["पुष्पस्य","पुष्पयोः","पुष्पाणाम्"],["पुष्पे","पुष्पयोः","पुष्पेषु"],["हे पुष्प","हे पुष्पे","हे पुष्पाणि"]],
+"ज्ञानम्":[["ज्ञानम्","ज्ञाने","ज्ञानानि"],["ज्ञानम्","ज्ञाने","ज्ञानानि"],["ज्ञानेन","ज्ञानाभ्याम्","ज्ञानैः"],["ज्ञानाय","ज्ञानाभ्याम्","ज्ञानेभ्यः"],["ज्ञानात्","ज्ञानाभ्याम्","ज्ञानेभ्यः"],["ज्ञानस्य","ज्ञानयोः","ज्ञानानाम्"],["ज्ञाने","ज्ञानयोः","ज्ञानेषु"],["हे ज्ञान","हे ज्ञाने","हे ज्ञानानि"]],
+"कमलम्":[["कमलम्","कमले","कमलानि"],["कमलम्","कमले","कमलानि"],["कमलेन","कमलाभ्याम्","कमलैः"],["कमलाय","कमलाभ्याम्","कमलेभ्यः"],["कमलात्","कमलाभ्याम्","कमलेभ्यः"],["कमलस्य","कमलयोः","कमलानाम्"],["कमले","कमलयोः","कमलेषु"],["हे कमल","हे कमले"

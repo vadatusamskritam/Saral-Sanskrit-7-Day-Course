@@ -67,7 +67,31 @@ table th,table td{border:1px solid #93c5fd;padding:8px;text-align:center}table t
 </div>
 <div id="quiz" class="hidden"><div class="card"><h2>📝 7-Divasiya Quiz - Self Test</h2><p id="quizScore">Score: 0 / 7</p><div id="quizBox"></div><button class="btn" onclick="checkQuiz()">✅ उत्तर जांचो</button><p id="quizResult" style="margin-top:10px;font-weight:bold"></p></div></div>
 <div id="cert" class="hidden"><div class="card"><h2>🏆 प्रमाण पत्र जनरेटर</h2><input id="certName" placeholder="अपना नाम लिखो"><input id="certCity" placeholder="शहर / गाँव - जैसे Orai"><button class="btn" onclick="makeCert()">🎓 प्रमाण पत्र बनाओ</button><div id="printArea" style="margin-top:14px"><div id="certBox" class="cert hidden"><div style="font-size:36px">🕉️</div><h2>प्रमाण पत्र</h2><p>सरल संस्कृत - 7 दिवसीय डिजिटल कोर्स</p><h3 id="cName" style="font-size:24px;color:#7c2d12"></h3><p id="cCity"></p><p>इन्होंने संस्कृत का 7-दिवसीय कोर्स सफलतापूर्वक पूर्ण किया।</p><p>Quiz Score: <b id="cScore">-</b></p><p style="margin-top:12px">✍️ सत्यम् मिश्रा (GOLD MEDALIST)</p></div></div><button class="btn2" onclick="window.print()" style="margin-top:10px">🖨️ Print / PDF</button></div></div>
-<div id="daan" class="hidden"><div class="card"><h2>🙏 संस्कृत संवर्धन दान</h2><p>आपका दान पुस्तक, पाठशाला और गरीब बच्चों की शिक्षा में लगेगा।</p><input id="donorName" placeholder="दाता का नाम"><input id="donorAmt" type="number" placeholder="राशि ₹ - जैसे 101"><select id="donorMode"><option>UPI</option><option>Cash</option><option>Bank Transfer</option></select><button class="btn" onclick="makeReceipt()">🧾 दान पावती बनाओ</button><div id="printArea2" style="margin-top:14px"><div id="receiptBox" class="card hidden" style="border:2px dashed #7c2d12;text-align:center"><h2>🧾 दान पावती</h2><p>सरल संस्कृत संवर्धन मिशन</p><p>पावती नं: <b id="rNo"></b> | दिनांक: <b id="rDate"></b></p><h3 id="rName"></h3><p>राशि: <b id="rAmt"></b> | माध्यम: <b id="rMode"></b></p><p>🙏 धन्यवाद! आपका दान संस्कृत सेवा में समर्पित है।</p><p>✍️ सत्यम् मिश्रा - GOLD MEDALIST</p></div></div><button class="btn2" onclick="printReceipt()">🖨️ पावती प्रिंट करो</button></div></div>
+<div id="daan" class="hidden"><div class="card"><h2>🙏 दान - ज्ञान दान</h2>
+<p>संस्कृत के प्रचार के लिए सहयोग करें। आपका छोटा सा दान, किसी बच्चे की संस्कृत शिक्षा बनेगा।</p>
+
+<p style="margin:10px 0"><b>राशि चुनें:</b></p>
+<div>
+<button class="btn2" onclick="setAmt(11)">₹11</button>
+<button class="btn2" onclick="setAmt(51)">₹51</button>
+<button class="btn2" onclick="setAmt(101)">₹101</button>
+<button class="btn2" onclick="setAmt(501)">₹501</button>
+</div>
+<input id="daanAmt" type="number" value="51" placeholder="अपनी राशि लिखें - जैसे: 101">
+<p style="margin:8px 0"><b>UPI ID:</b> 8005100568@axl <button class="btn2" onclick="copyUPI()">📋 Copy</button></p>
+
+<button class="btn" style="background:#16a34a" onclick="payUPI()">📱 UPI App से Pay करो - GPay / PhonePe / Paytm</button>
+
+<div style="text-align:center;margin-top:14px;border:2px dashed #f59e0b;padding:14px;border-radius:12px">
+<p><b>QR Code Scan करके Pay करो:</b></p>
+<img id="qrImg" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=8005100568@axl%26pn=Satyam%20Mishra%26cu=INR" style="width:180px;height:180px">
+<p style="font-size:13px;color:#666">QR ko GPay / PhonePe / Paytm से Scan करो</p>
+</div>
+
+<p style="margin-top:10px;font-size:13px">Payment के बाद Screenshot <b>WhatsApp</b> पर भेज दें, ताकि आपका नाम <b>दानदाता सूची</b> में जोड़ा जा सके।</p>
+<button class="btn2" onclick="window.open('https://wa.me/918005100568?text='+encodeURIComponent('नमस्ते! मैंने संस्कृत मिशन के लिए दान किया है।'))">💬 WhatsApp पर Screenshot भेजें</button>
+<p id="payMsg" style="margin-top:8px;font-weight:bold;color:green"></p>
+</div></div>
 </div>
 <div id="drawer" class="hidden"><button class="close" onclick="closeDrawer()">✕ बंद</button><div id="drawerContent"></div></div>
 <footer style="text-align:center;padding:18px;opacity:.7">© सरल संस्कृत • सत्यम् मिश्रा (GOLD MEDALIST) • जयतु संस्कृतम् 🙏</footer>
@@ -177,4 +201,8 @@ dict.push(
 ['दूरवाणी','टेलीफोन','modern','आधुनिक यंत्र'],['विमानम्','हवाई जहाज','modern','आधुनिक यंत्र'],['रेलयानम्','ट्रेन','modern','आधुनिक यंत्र'],['मोटरयानम्','कार','modern','आधुनिक यंत्र'],['विद्युत्','बिजली','modern','आधुनिक यंत्र'],['यन्त्रम्','मशीन','modern','आधुनिक यंत्र']
 );
 renderDict(); renderDays(); renderQuiz(); showRoopTopic('pulling');
+function setAmt(a){document.getElementById('daanAmt').value=a;updateQR();}
+function copyUPI(){navigator.clipboard.writeText('8005100568@axl');alert('UPI ID Copy ho gayi ✅ - 8005100568@axl');}
+function updateQR(){let amt=document.getElementById('daanAmt').value||51;document.getElementById('qrImg').src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent('upi://pay?pa=8005100568@axl&pn=Satyam Mishra&am='+amt+'&cu=INR&tn=Sanskrit Daan');}
+function payUPI(){let amt=document.getElementById('daanAmt').value||51;let url='upi://pay?pa=8005100568@axl&pn=Satyam Mishra&am='+amt+'&cu=INR&tn=Sanskrit Daan';window.location.href=url;document.getElementById('payMsg').innerHTML='✅ UPI App khul raha hai... Agar na khule to QR Scan karo ya UPI ID Copy karke Pay karo.';}
 </script></body></html>

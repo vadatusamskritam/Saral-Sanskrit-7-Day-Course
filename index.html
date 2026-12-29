@@ -136,7 +136,7 @@ let quizBank=[
 {q:"विद्या ददाति ___ ?",o:["धनम्","विनयम्","सुखम्"],a:1},{q:"पठामि = ?",o:["मैं पढ़ता हूँ","तुम पढ़ते हो","वह पढ़ता है"],a:0},{q:"गच्छामि = ?",o:["मैं जाता हूँ","मैं आता हूँ","मैं पढ़ता हूँ"],a:0},{q:"विमानम् = ?",o:["हवाई जहाज","ट्रेन","कार"],a:0},{q:"रेलयानम् = ?",o:["ट्रेन","कार","जहाज"],a:0},{q:"विद्युत् = ?",o:["बिजली","पानी","हवा"],a:0},{q:"पुष्पम् = ?",o:["फल","फूल","पत्ता"],a:1},{q:"ज्ञानम् = ?",o:["ज्ञान","धन","बल"],a:0},{q:"माता का संस्कृत?",o:["माता","पिता","भगिनी"],a:0},{q:"धेनु = ?",o:["गाय","भैंस","बकरी"],a:0}
 ];
 let quizQ=[...quizBank].sort(()=>Math.random()-0.5).slice(0,10);
-function show(id,btn){document.querySelectorAll('.wrap > div').forEach(d=>d.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0);}
+function show(id,btn){document.querySelectorAll('.wrap > div').forEach(d=>d.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0);if(id=='notes')renderNotes();}
 function renderDict(){
 let s=(document.getElementById('search').value||'').toLowerCase(), f=document.getElementById('filter').value;
 let list=dict.filter(x=>(f=='all'||x[2]==f)&&(x[0].includes(s)||x[1].toLowerCase().includes(s)||s==''));
